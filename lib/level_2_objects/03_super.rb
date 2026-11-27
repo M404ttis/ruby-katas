@@ -9,17 +9,21 @@
 
 # Animal is done for you. Read it, then write the subclasses below.
 class Animal
+  # @return [String]
   attr_reader :name
 
+  # @param name [String]
   def initialize(name)
     @name = name
   end
 
+  # @return [String]
   def speak
     "..."
   end
 
   # "Rex the dog", "Tom the cat" – uses the class name of whoever is calling
+  # @return [String]
   def describe
     "#{name} the #{self.class.name.downcase}"
   end

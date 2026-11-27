@@ -7,19 +7,23 @@
 
 # 1. Clean up and capitalise every word:  "  hello   wORLD " => "Hello World"
 #    One chain: strip, split, map(&:capitalize), join(" ")
-def title_case(str)
-end
+# @param str [String]
+# @return [String]
+def title_case(str); end
 
 # 2. The n most frequent words (lowercased) of a text, ties broken alphabetically.
 #    top_words("the cat and the hat and the bat", 2) => ["the", "and"]
 #    Chain idea: downcase -> scan(/[a-z']+/) -> tally -> sort_by -> first(n) -> map(&:first)
-def top_words(text, n)
-end
+# @param text [String]
+# @param number [Integer]
+# @return [Array<String>]
+def top_words(text, number); end
 
 # 3. Average of the even numbers as a Float, 0.0 if there are none.
 #    average_of_evens([1, 2, 3, 4, 10]) => 5.333...
-def average_of_evens(numbers)
-end
+# @param numbers [Array<Integer>]
+# @return [Float]
+def average_of_evens(numbers); end
 
 # 4. Build your own chainable object. Every builder method must RETURN SELF,
 #    otherwise the chain breaks (the next call would hit nil or the wrong object).
